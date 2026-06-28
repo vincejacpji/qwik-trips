@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Qwik Trips — Travel, Simplified</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Platypi:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>if(localStorage.getItem('qwik-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')</script>
+<script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+</head>
+<body>
+
+<header class="site-header on-dark">
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <img src="assets/Pixel@3x.png" class="logo-img" alt="Qwik Trips">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="mice.html">MICE / Corporate</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-outline btn-sm">Plan My Trip</a>
+      <label class="theme-switch" title="Toggle dark mode">
+        <input type="checkbox" id="themeToggle" class="theme-toggle-input">
+        <span class="theme-switch-track">
+          <span class="theme-switch-thumb"></span>
+          <span class="theme-switch-icon theme-switch-sun">☀</span>
+          <span class="theme-switch-icon theme-switch-moon">☽</span>
+        </span>
+      </label>
+      <button class="nav-toggle" aria-label="Menu" style="color:#fff;background:none;border:none;font-size:20px;">☰</button>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1800&q=80" alt="Misty mountain range reflected in a still lake at sunrise"></div>
+  <div class="hero-inner">
+    <span class="hero-eyebrow">Qwik Trips · Leisure & Corporate Travel</span>
+    <h1>Travel that feels as safe as it looks beautiful.</h1>
+    <p class="hero-sub">Curated journeys across mountains, coastlines and heritage trails — and end-to-end corporate incentives — handled with reassuring, on-ground care from arrival to departure.</p>
+    <div class="hero-cta">
+      <a href="packages.html" class="btn btn-teal">Explore Packages →</a>
+      <a href="mice.html" class="btn btn-outline">Plan a Corporate Retreat</a>
+    </div>
+    <div class="hero-search">
+      <div class="glass-field">
+        <label>Destination</label>
+        <select><option>Where to?</option><option>Bali, Indonesia</option><option>Phuket, Thailand</option><option>Tbilisi, Georgia</option><option>Halong Bay, Vietnam</option><option>Doha, Qatar</option></select>
+      </div>
+      <div class="glass-divider"></div>
+      <div class="glass-field">
+        <label>Travel Dates</label>
+        <input type="text" placeholder="Add dates">
+      </div>
+      <div class="glass-divider"></div>
+      <div class="glass-field">
+        <label>Group Size</label>
+        <input type="text" placeholder="Travellers / delegates">
+      </div>
+      <a href="packages.html" class="btn btn-teal">Start Journey →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Why Qwik Trips</span>
+      <h2>Reassurance, built into every itinerary</h2>
+      <p>From first enquiry to final departure transfer, every detail is pre-vetted so you can simply enjoy the journey.</p>
+    </div>
+    <div class="value-grid">
+      <div class="value-card"><div class="value-num">01</div><h4>Vetted & Safe</h4><p>Hand-picked hotels, guides and transfers, checked long before you arrive.</p></div>
+      <div class="value-card"><div class="value-num">02</div><h4>24/7 On-ground Team</h4><p>Dedicated coordinators travel with every group — help is one call away.</p></div>
+      <div class="value-card"><div class="value-num">03</div><h4>Seamless MICE Execution</h4><p>Galas, conferences and team-building, fully produced end to end.</p></div>
+      <div class="value-card"><div class="value-num">04</div><h4>Curated Indian Dining</h4><p>Familiar, comforting cuisine paired with authentic local experiences.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head left">
+      <span class="kicker">Featured Journeys</span>
+      <h2>Mountains, coastlines & heritage trails</h2>
+    </div>
+    <div class="masonry">
+      <div class="mas-card mas-1">
+        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80" alt="Bali temple on lake">
+        <span class="mas-tag">Indonesia · 5 Days</span>
+        <div class="mas-body"><h3>Amazing Bali Island Retreat</h3><span>Nusa Penida safari, Uluwatu cliffs & gala finale</span></div>
+        <a class="mas-link" href="package.html"></a>
+      </div>
+      <div class="mas-card mas-2">
+        <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=700&q=80" alt="Halong Bay boats">
+        <span class="mas-tag">Vietnam · 5 Days</span>
+        <div class="mas-body"><h3>Cooperation, Culture & Cruise</h3><span>Overnight Halong Bay cruise</span></div>
+        <a class="mas-link" href="packages.html"></a>
+      </div>
+      <div class="mas-card mas-3">
+        <img src="https://images.unsplash.com/photo-1542640244-7e672d6cef4e?auto=format&fit=crop&w=700&q=80" alt="Mount Fuji and pagoda at sunset">
+        <span class="mas-tag">Japan · 8 Days</span>
+        <div class="mas-body"><h3>Honshu Dynamic Orientation</h3><span>Kyoto to Mt. Fuji & Tokyo</span></div>
+        <a class="mas-link" href="packages.html"></a>
+      </div>
+      <div class="mas-card mas-4">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="Turquoise beach">
+        <span class="mas-tag">Thailand</span>
+        <div class="mas-body"><h3>Phuket Island Dynamics</h3></div>
+        <a class="mas-link" href="packages.html"></a>
+      </div>
+      <div class="mas-card mas-6">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=700&q=80" alt="Snowy mountains">
+        <span class="mas-tag">Georgia</span>
+        <div class="mas-body"><h3>Kazbegi Alpine Retreat</h3></div>
+        <a class="mas-link" href="packages.html"></a>
+      </div>
+      <div class="mas-card mas-7">
+        <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=700&q=80" alt="Golden heritage temple">
+        <span class="mas-tag">Cambodia</span>
+        <div class="mas-body"><h3>Angkor Heritage Getaway</h3></div>
+        <a class="mas-link" href="packages.html"></a>
+      </div>
+    </div>
+    <div style="text-align:center; margin-top:48px;">
+      <a href="packages.html" class="btn btn-outline-dark">View All 15 Packages →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight">
+  <div class="container">
+    <div class="newsletter-band">
+      <svg class="newsletter-decor left" width="220" height="220" viewBox="0 0 24 24" fill="#fff"><path d="M2 16 8 6l3 5 2.5-3.5L20 16Z"/></svg>
+      <span class="kicker" style="justify-content:center;">Stay Inspired</span>
+      <h2>Get fresh itineraries & incentive ideas in your inbox</h2>
+      <p>Join our newsletter for new destinations, seasonal offers and corporate incentive inspiration — no spam, ever.</p>
+      <form class="newsletter-form" data-fake-submit>
+        <input type="email" placeholder="you@company.com" required>
+        <button class="btn btn-teal" type="submit">Subscribe</button>
+      </form>
+      <p class="form-success" style="display:none; margin-top:14px; font-size:13.5px; color:var(--teal-300);">✓ You're subscribed — welcome aboard.</p>
+      <svg class="newsletter-decor right" width="220" height="220" viewBox="0 0 24 24" fill="#fff"><path d="M2 16 8 6l3 5 2.5-3.5L20 16Z"/></svg>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="assets/Pixel@3x.png" class="logo-img" alt="Qwik Trips">
+        </div>
+        <p>Corporate and leisure travel experiences designed around safety, comfort and unforgettable moments.</p>
+        <div class="social-row">
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+          <a href="#"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="8" y1="11" x2="8" y2="16"/><path d="M12 13c0-1.5 1-2.5 2.5-2.5S17 11.5 17 13v3"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="packages.html">Packages</a></li><li><a href="mice.html">MICE / Corporate</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Top Destinations</h4><ul><li><a href="package.html">Bali, Indonesia</a></li><li><a href="packages.html">Phuket, Thailand</a></li><li><a href="packages.html">Tbilisi, Georgia</a></li><li><a href="packages.html">Halong Bay, Vietnam</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li>hello@qwiktrips.com</li><li>+91 98765 43210</li><li>Mumbai · Delhi · Bengaluru</li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Qwik Trips. All rights reserved.</span>
+      <span>Privacy Policy · Terms of Service</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

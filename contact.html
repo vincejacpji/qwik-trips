@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — Qwik Trips</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Platypi:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>if(localStorage.getItem('qwik-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')</script>
+<script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <img src="assets/Pixel@3x.png" class="logo-img" alt="Qwik Trips">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="mice.html">MICE / Corporate</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-outline-dark btn-sm">Plan My Trip</a>
+      <label class="theme-switch" title="Toggle dark mode">
+        <input type="checkbox" id="themeToggle" class="theme-toggle-input">
+        <span class="theme-switch-track">
+          <span class="theme-switch-thumb"></span>
+          <span class="theme-switch-icon theme-switch-sun">☀</span>
+          <span class="theme-switch-icon theme-switch-moon">☽</span>
+        </span>
+      </label>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<section class="section--tight">
+  <div class="container">
+    <div class="section-head left" style="margin-bottom:40px;">
+      <span class="kicker">Get in Touch</span>
+      <h1 style="font-size:clamp(34px,4.4vw,52px); margin-bottom:14px;">We'd love to help plan your next journey.</h1>
+      <p style="max-width:560px;">Whether it's a family getaway or a 250-person corporate incentive, our team typically responds within a few hours.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-form-pane">
+        <h4 style="font-family:var(--ff-serif); font-size:20px; margin-bottom:6px;">Send Us a Message</h4>
+        <p style="margin-bottom:28px;">Fill in the form and our travel specialists will get back to you shortly.</p>
+        <form data-fake-submit>
+          <div class="form-grid">
+            <div class="field"><label>Full Name</label><input type="text" placeholder="Your name" required></div>
+            <div class="field"><label>Email</label><input type="email" placeholder="you@example.com" required></div>
+            <div class="field"><label>Phone</label><input type="tel" placeholder="+91 98765 43210"></div>
+            <div class="field"><label>Subject</label><select><option>General Enquiry</option><option>Package Booking</option><option>MICE / Corporate Event</option><option>Existing Booking Support</option></select></div>
+            <div class="field full"><label>Message</label><textarea rows="4" placeholder="Tell us about your trip — destination, dates, group size..." required></textarea></div>
+          </div>
+
+          <button type="button" class="more-info-toggle" id="moreInfoToggle">
+            <span>+ Provide more info</span>
+            <span class="more-info-hint">Optional — helps us build your travel profile faster</span>
+          </button>
+
+          <div class="more-info-panel" id="moreInfoPanel">
+            <p style="font-size:13px; margin-bottom:18px;">None of these are required to send your message — we'll reach out either way — but filling them in helps our team prepare a faster, more accurate quote.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label>Destination</label>
+                <select>
+                  <option value="">Select destination</option>
+                  <option>Bali, Indonesia</option>
+                  <option>Phuket, Thailand</option>
+                  <option>Tbilisi & Kazbegi, Georgia</option>
+                  <option>Halong Bay, Vietnam</option>
+                  <option>Doha, Qatar</option>
+                  <option>Almaty, Kazakhstan</option>
+                  <option>Manama, Bahrain</option>
+                  <option>Siem Reap, Cambodia</option>
+                  <option>Kuala Lumpur & Malacca, Malaysia</option>
+                  <option>Kandy & Colombo, Sri Lanka</option>
+                  <option>Shanghai & Beijing, China</option>
+                  <option>Hong Kong & Macau</option>
+                  <option>Ho Chi Minh City, Vietnam</option>
+                  <option>Osaka, Kyoto & Tokyo, Japan</option>
+                  <option>Da Nang & Hoi An, Vietnam</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Departure City</label>
+                <select>
+                  <option value="">Select city</option>
+                  <option>Mumbai</option>
+                  <option>Delhi</option>
+                  <option>Bengaluru</option>
+                  <option>Hyderabad</option>
+                  <option>Chennai</option>
+                  <option>Kolkata</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Date of Departure</label>
+                <select>
+                  <option value="">Select timing</option>
+                  <option>Within 1 month</option>
+                  <option>1–3 months</option>
+                  <option>3–6 months</option>
+                  <option>6+ months</option>
+                  <option>Flexible / Not decided</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Number of People</label>
+                <select>
+                  <option value="">Select group size</option>
+                  <option>1–5</option>
+                  <option>6–15</option>
+                  <option>16–30</option>
+                  <option>31–50</option>
+                  <option>51–100</option>
+                  <option>100+</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Number of Days</label>
+                <select>
+                  <option value="">Select duration</option>
+                  <option>2–3 Days</option>
+                  <option>4–5 Days</option>
+                  <option>6–7 Days</option>
+                  <option>8+ Days</option>
+                </select>
+              </div>
+              <div class="field">
+                <label>Budget per Person</label>
+                <select>
+                  <option value="">Select budget</option>
+                  <option>Under ₹50,000</option>
+                  <option>₹50,000 – ₹75,000</option>
+                  <option>₹75,000 – ₹1,00,000</option>
+                  <option>₹1,00,000 – ₹1,50,000</option>
+                  <option>₹1,50,000+</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="margin-top:22px;">Send Message →</button>
+          <p class="form-success" style="display:none; margin-top:14px; font-size:13.5px; color:var(--teal-600);">✓ Message sent — we'll be in touch within 24 hours.</p>
+        </form>
+      </div>
+      <div class="contact-photo-pane">
+        <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=900&q=80" alt="Overwater resort interior">
+        <div class="locations-card">
+          <h5>Explore Our Locations</h5>
+          <div class="loc-row">📍 <div><strong>Head Office</strong><br>BKC, Mumbai 400051</div></div>
+          <div class="loc-row">📞 <div><strong>Phone</strong><br>+91 98765 43210 · Mon–Sat 9–7</div></div>
+          <div class="loc-row">🏢 <div><strong>Corporate / MICE Desk</strong><br>mice@qwiktrips.com</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight">
+  <div class="container">
+    <div class="newsletter-band">
+      <svg class="newsletter-decor left" width="220" height="220" viewBox="0 0 24 24" fill="#fff"><path d="M2 16 8 6l3 5 2.5-3.5L20 16Z"/></svg>
+      <span class="kicker" style="justify-content:center;">Stay Inspired</span>
+      <h2>Get fresh itineraries & incentive ideas in your inbox</h2>
+      <p>Join our newsletter for new destinations, seasonal offers and corporate incentive inspiration — no spam, ever.</p>
+      <form class="newsletter-form" data-fake-submit>
+        <input type="email" placeholder="you@company.com" required>
+        <button class="btn btn-teal" type="submit">Subscribe</button>
+      </form>
+      <p class="form-success" style="display:none; margin-top:14px; font-size:13.5px; color:var(--teal-300);">✓ You're subscribed — welcome aboard.</p>
+      <svg class="newsletter-decor right" width="220" height="220" viewBox="0 0 24 24" fill="#fff"><path d="M2 16 8 6l3 5 2.5-3.5L20 16Z"/></svg>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="assets/Pixel@3x.png" class="logo-img" alt="Qwik Trips"></div>
+        <p>Corporate and leisure travel experiences designed around safety, comfort and unforgettable moments.</p>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="packages.html">Packages</a></li><li><a href="mice.html">MICE / Corporate</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Top Destinations</h4><ul><li><a href="package.html">Bali, Indonesia</a></li><li><a href="packages.html">Phuket, Thailand</a></li><li><a href="packages.html">Tbilisi, Georgia</a></li><li><a href="packages.html">Halong Bay, Vietnam</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li>hello@qwiktrips.com</li><li>+91 98765 43210</li><li>Mumbai · Delhi · Bengaluru</li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Qwik Trips. All rights reserved.</span><span>Privacy Policy · Terms of Service</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

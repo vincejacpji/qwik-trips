@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exclusive Packages — Qwik Trips</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Platypi:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>if(localStorage.getItem('qwik-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')</script>
+<script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+</head>
+<body class="page-packages">
+
+<header class="site-header on-dark">
+  <nav class="nav">
+    <a href="index.html" class="logo">
+      <img src="assets/Pixel@3x.png" class="logo-img" alt="Qwik Trips">
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="packages.html" class="active">Packages</a></li>
+      <li><a href="mice.html">MICE / Corporate</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-outline btn-sm">Plan My Trip</a>
+      <label class="theme-switch" title="Toggle dark mode">
+        <input type="checkbox" id="themeToggle" class="theme-toggle-input">
+        <span class="theme-switch-track">
+          <span class="theme-switch-thumb"></span>
+          <span class="theme-switch-icon theme-switch-sun">☀</span>
+          <span class="theme-switch-icon theme-switch-moon">☽</span>
+        </span>
+      </label>
+      <button class="nav-toggle" aria-label="Menu" style="color:#fff;background:none;border:none;font-size:20px;">☰</button>
+    </div>
+  </nav>
+</header>
+
+<section class="hero hero--small" style="min-height:50vh;">
+  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1800&q=80" alt="Halong Bay karst islands"></div>
+  <div class="hero-inner">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Packages</div>
+    <h1>Exclusive Packages</h1>
+    <p class="hero-sub">15 curated journeys across 12 countries — fully escorted, Indian-dining friendly, and built for safe, seamless group travel.</p>
+  </div>
+</section>
+
+<section class="section section--pkg-dark">
+  <div class="container">
+
+    <div class="filter-row">
+      <button class="filter-chip active" data-filter="all">All Packages</button>
+      <button class="filter-chip" data-filter="mountains">Mountains & Alpine</button>
+      <button class="filter-chip" data-filter="islands">Islands & Coast</button>
+      <button class="filter-chip" data-filter="heritage">Heritage & Culture</button>
+      <button class="filter-chip" data-filter="city">City & Skyline</button>
+    </div>
+
+    <div class="feature-pkg">
+      <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1600&q=80" alt="Bali temple on lake">
+      <div class="feature-pkg-body">
+        <div>
+          <span class="tag">Indonesia · 5 Days</span>
+          <h2>Amazing Bali Island Retreat</h2>
+          <p>Marine sports, Uluwatu cliffs, a Nusa Penida speedboat safari and a premium gala dinner finale.</p>
+          <a href="package.html" class="btn btn-teal" style="margin-top:8px;">View Itinerary →</a>
+        </div>
+        <div class="feature-price"><span>Starting from</span><strong>₹68,500</strong></div>
+      </div>
+    </div>
+
+    <div class="pkg-grid-dark">
+
+      <article class="pkg-card-dark" data-category="mountains">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=700&q=80" alt="Almaty mountains">
+        <div class="body"><span class="tag">Kazakhstan · 4 Days</span><h3>Almaty Strategic Getaway</h3><p>Kok Tobe cable car, Shymbulak resort, corporate gala.</p><div class="pricerow"><span>From ₹54,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="islands">
+        <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=700&q=80" alt="Halong Bay cruise">
+        <div class="body"><span class="tag">Vietnam · 5 Days</span><h3>Cooperation, Culture & Cruise</h3><p>Overnight Halong Bay cruise, incense village, Ninh Binh sampans.</p><div class="pricerow"><span>From ₹58,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="city">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=80" alt="Desert road">
+        <div class="body"><span class="tag">Qatar · 5 Days</span><h3>Strategic Getaway & Gala</h3><p>Dhow cruise, desert safari or Banana Island, Mandarin Oriental gala.</p><div class="pricerow"><span>From ₹89,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="islands">
+        <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=700&q=80" alt="Overwater island resort">
+        <div class="body"><span class="tag">Bahrain · 4 Days</span><h3>Exhaustive Island Retreat</h3><p>Al Dar Island water sports, F1 circuit tour, ballroom gala.</p><div class="pricerow"><span>From ₹71,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="heritage">
+        <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=700&q=80" alt="Golden temple">
+        <div class="body"><span class="tag">Cambodia · 4 Days</span><h3>Angkor Heritage Getaway</h3><p>Angkor Wat, Tonle Sap floating villages, pool party.</p><div class="pricerow"><span>From ₹49,500</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="mountains">
+        <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?auto=format&fit=crop&w=700&q=80" alt="Misty highland forest">
+        <div class="body"><span class="tag">Malaysia · 4 Days</span><h3>Urban Dynamics & Highlands</h3><p>Genting Highlands, Batu Caves, Malacca heritage walk.</p><div class="pricerow"><span>From ₹52,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="heritage">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=80" alt="Highland tea estate forest">
+        <div class="body"><span class="tag">Sri Lanka · 4 Days</span><h3>Cultural Heritage & Highlands</h3><p>Temple of the Sacred Tooth Relic, Pedro Tea Estate, elephant orphanage.</p><div class="pricerow"><span>From ₹46,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="city">
+        <img src="https://images.unsplash.com/photo-1535139262971-c51845709a48?auto=format&fit=crop&w=700&q=80" alt="Illuminated Chinese temple">
+        <div class="body"><span class="tag">China · 7 Days</span><h3>Shanghai & Beijing Heritage</h3><p>The Bund, Great Wall at Badaling, Forbidden City.</p><div class="pricerow"><span>From ₹98,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="city">
+        <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=700&q=80" alt="City skyline at dusk">
+        <div class="body"><span class="tag">Hong Kong & Macau · 7 Days</span><h3>Dual-Destination Retreat</h3><p>Macau Tower, Victoria Peak, Disneyland, Ocean Park.</p><div class="pricerow"><span>From ₹1,05,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="heritage">
+        <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=700&q=80" alt="Mekong river boats">
+        <div class="body"><span class="tag">Vietnam · 4 Days</span><h3>Saigon & Mekong Delta</h3><p>Cu Chi Tunnels, hand-rowed Mekong sampans, cocktail gala.</p><div class="pricerow"><span>From ₹55,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="mountains">
+        <img src="https://images.unsplash.com/photo-1542640244-7e672d6cef4e?auto=format&fit=crop&w=700&q=80" alt="Mount Fuji and pagoda">
+        <div class="body"><span class="tag">Japan · 8 Days</span><h3>Honshu Dynamic Orientation</h3><p>Arashiyama bamboo grove, Mt. Fuji, Hakone, teamLab Tokyo.</p><div class="pricerow"><span>From ₹1,42,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="islands">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="Turquoise beach">
+        <div class="body"><span class="tag">Thailand · 4 Days</span><h3>Phuket Island Dynamics</h3><p>Phi Phi speedboat cruise, Tiger Park, corporate pool party.</p><div class="pricerow"><span>From ₹47,500</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="mountains">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=700&q=80" alt="Caucasus mountains">
+        <div class="body"><span class="tag">Georgia · 4 Days</span><h3>Tbilisi & Kazbegi Alpine Retreat</h3><p>4x4 jeep safari, Gergeti Trinity Church, Uplistsikhe cave city.</p><div class="pricerow"><span>From ₹61,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="islands">
+        <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?auto=format&fit=crop&w=700&q=80" alt="Overwater villa view">
+        <div class="body"><span class="tag">Vietnam · 7 Days</span><h3>Phu Quoc & Saigon Dynamics</h3><p>Record-breaking Hon Thom cable car, VinWonders, Mekong gala.</p><div class="pricerow"><span>From ₹92,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+      <article class="pkg-card-dark" data-category="heritage">
+        <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=700&q=80" alt="Golden Hoi An style temple">
+        <div class="body"><span class="tag">Vietnam · 4 Days</span><h3>Da Nang & Hoi An Heritage</h3><p>Ba Na Hills' Golden Bridge, Thu Bon lantern cruise, award gala.</p><div class="pricerow"><span>From ₹57,000</span><span>→</span></div></div>
+        <a class="card-link" href="packages.html"></a>
+      </article>
+
+    </div>
+
+    <div class="cta-band" style="margin-top:64px;">
+      <h2>Can't find the right fit?</h2>
+      <p>Tell us your group size, dates and dream destination — we'll tailor a brand-new itinerary just for you.</p>
+      <div class="cta-row">
+        <a href="contact.html" class="btn btn-teal">Design Your Own Journey</a>
+        <a href="mice.html" class="btn btn-outline">Corporate / MICE Enquiry</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><img src="assets/Pixel@3x.png" class="logo-img" alt="Qwik Trips"></div>
+        <p>Corporate and leisure travel experiences designed around safety, comfort and unforgettable moments.</p>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="packages.html">Packages</a></li><li><a href="mice.html">MICE / Corporate</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Top Destinations</h4><ul><li><a href="package.html">Bali, Indonesia</a></li><li><a href="packages.html">Phuket, Thailand</a></li><li><a href="packages.html">Tbilisi, Georgia</a></li><li><a href="packages.html">Halong Bay, Vietnam</a></li></ul></div>
+      <div><h4>Get in Touch</h4><ul><li>hello@qwiktrips.com</li><li>+91 98765 43210</li><li>Mumbai · Delhi · Bengaluru</li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Qwik Trips. All rights reserved.</span><span>Privacy Policy · Terms of Service</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
